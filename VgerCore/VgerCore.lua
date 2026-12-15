@@ -1,8 +1,8 @@
 ﻿-- VgerCore  by Vger-Azjol-Nerub
 -- www.vgermods.com
--- © 2006-2026 Travis Spomer.  This mod is released under the Creative Commons Attribution-NonCommercial-NoDerivs 3.0 license.
+-- © 2006-2026 Travis Spomer.
 -- 
--- Version 1.0.25 -- SecretsExist
+-- Version 1.0.25 -- SecretRestrictions
 local VgerCoreThisVersion = 1.25
 -- 
 -- VgerCore contains functionality that is shared by Vger's mods.

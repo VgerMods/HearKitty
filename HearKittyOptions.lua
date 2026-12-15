@@ -1,5 +1,5 @@
 ﻿-- Hear Kitty by Vger-Azjol-Nerub
--- See Readme.htm for more information.
+-- See Readme.md for more information.
 
 ------------------------------------------------------------
 

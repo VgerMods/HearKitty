@@ -38,9 +38,11 @@ You can get new sound packs to change the sounds that Hear Kitty makes. They're 
 
 ## Contacting the author
 
+I do not expect to make further significant changes to Hear Kitty. It’s been an honor to be a part of your journeys through Azeroth.
+
 * [See all of my addons](https://www.vgermods.com)
 * You can reach me on [Facebook](https://www.facebook.com/vgermods)
-* Leave a comment on [CurseForge](https://www.curseforge.com/wow/addons/hear-kitty)
+* I am no longer regularly monitoring [CurseForge](https://www.curseforge.com/wow/addons/hear-kitty)
 * Email vger at vgermods.com
 
 ## Hear Kitty Options
@@ -107,7 +109,11 @@ Another one of Vger's mods, "Gyro: Get Your Raid On!", lets you set up macros th
 
 ## Release history
 
-### Version 1.12.4
+### Version 1.13.0
+
+I do not expect to make further significant changes to Hear Kitty. It’s been an honor to be a part of your journeys through Azeroth.
+
+* Hear Kitty is now licensed under the MIT license, which is not interesting to you unless you're also an addon author and does not affect the way that the addon functions. (Previously, it was licensed under Creative Commons Attribution-NonCommercial-NoDerivs 3.0.)
 
 ### Version 1.12.3
 
@@ -423,4 +429,4 @@ This version is compatible with both the live 6.2.x realms and the Legion beta. 
 ---
 by Vger-Azjol-Nerub—[www.vgermods.com](https://www.vgermods.com)
 
-© 2006-2026 Travis Spomer. This mod is released under the Creative Commons [Attribution-NonCommercial-NoDerivs 3.0](http://creativecommons.org/licenses/by-nc-nd/3.0) license. By using the mod you agree to the terms of the license.
+© 2006-2026 Travis Spomer. This mod is released under the [MIT license](License.txt). By using the mod you agree to the terms of the license.
